@@ -1,0 +1,6 @@
+{
+  "name": "Kova",
+  "description": "Curated modern shopping app with editorial catalog, smooth multi-step checkout, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

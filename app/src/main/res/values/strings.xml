@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Kova</string>
+    <string name="brand_wordmark">Kova</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_shop">Shop</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_bag">Bag</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Screen -->
+    <string name="hero_eyebrow">AUTUMN / WINTER EDIT</string>
+    <string name="hero_headline">Objects built\nto endure.</string>
+    <string name="hero_subhead">Tactile audio, warm lighting, and everyday carry designed with quiet precision.</string>
+    <string name="hero_cta">Explore Edit</string>
+    <string name="section_featured">Featured Objects</string>
+    <string name="section_curated_sets">Curated Sets</string>
+    <string name="section_all_objects">All Objects</string>
+    <string name="quick_add">Add</string>
+    <string name="quick_added">Added</string>
+    <string name="action_toggle_theme">Toggle color theme</string>
+    <string name="action_search">Search catalog</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_favorite">Save to wishlist</string>
+    <string name="action_unfavorite">Remove from wishlist</string>
+    <string name="action_remove">Remove item</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_sort">Sort products</string>
+
+    <!-- Explore / Search -->
+    <string name="search_placeholder">Search lamps, audio, carry…</string>
+    <string name="explore_categories">Browse Categories</string>
+    <string name="explore_popular">Popular Searches</string>
+    <string name="explore_no_results_title">Nothing matched your search</string>
+    <string name="explore_no_results_body">Try another keyword or clear your active filters to see the full collection.</string>
+    <string name="explore_reset_filters">Clear filters</string>
+    <string name="sort_sheet_title">Sort by</string>
+
+    <!-- Product Detail -->
+    <string name="detail_finish">Finish</string>
+    <string name="detail_edition">Edition</string>
+    <string name="detail_materials">Materials &amp; Specs</string>
+    <string name="detail_shipping">Shipping &amp; Returns</string>
+    <string name="detail_reviews">Reviews</string>
+    <string name="detail_add_to_bag">Add to Bag</string>
+    <string name="detail_added_to_bag">Added to Bag</string>
+    <string name="detail_in_stock">In stock · Ships in 24h</string>
+    <string name="detail_shipping_copy">Complimentary express shipping on orders over $150. Free 30-day returns in original packaging. Backed by a 2-year studio warranty.</string>
+
+    <!-- Wishlist -->
+    <string name="saved_title">Saved</string>
+    <string name="saved_empty_title">Your saved list is empty</string>
+    <string name="saved_empty_body">Tap the heart on any object to keep track of pieces you love for later.</string>
+    <string name="saved_move_to_bag">Move to Bag</string>
+    <string name="saved_browse_cta">Explore Catalog</string>
+
+    <!-- Bag / Cart -->
+    <string name="bag_title">Shopping Bag</string>
+    <string name="bag_empty_title">Your bag is empty</string>
+    <string name="bag_empty_body">Discover studio audio, warm lighting, and waxed canvas carry built for daily ritual.</string>
+    <string name="bag_free_shipping_unlocked">Complimentary express shipping unlocked</string>
+    <string name="bag_promo_placeholder">Promo code</string>
+    <string name="bag_promo_apply">Apply</string>
+    <string name="bag_promo_hint">Try code KOVA10 for 10% off</string>
+    <string name="bag_promo_invalid">Code not recognized. Try KOVA10.</string>
+    <string name="bag_promo_applied">10% studio discount applied</string>
+    <string name="bag_subtotal">Subtotal</string>
+    <string name="bag_discount">Discount</string>
+    <string name="bag_shipping">Shipping</string>
+    <string name="bag_tax">Estimated Tax</string>
+    <string name="bag_total">Total</string>
+    <string name="bag_free">Free</string>
+    <string name="bag_checkout_cta">Proceed to Checkout</string>
+    <string name="bag_item_removed">Removed from bag</string>
+    <string name="bag_undo">Undo</string>
+    <string name="bag_decrease_qty">Decrease quantity</string>
+    <string name="bag_increase_qty">Increase quantity</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Checkout</string>
+    <string name="checkout_step_shipping">Shipping</string>
+    <string name="checkout_step_payment">Payment</string>
+    <string name="checkout_step_review">Review</string>
+    <string name="checkout_shipping_address">Delivery Address</string>
+    <string name="checkout_add_address">Add new address</string>
+    <string name="checkout_delivery_method">Delivery Speed</string>
+    <string name="checkout_continue_payment">Continue to Payment</string>
+    <string name="checkout_payment_method">Payment Method</string>
+    <string name="checkout_add_card">Add new card</string>
+    <string name="checkout_billing_same">Billing address same as shipping</string>
+    <string name="checkout_continue_review">Review Order</string>
+    <string name="checkout_review_items">Items</string>
+    <string name="checkout_edit">Edit</string>
+    <string name="checkout_place_order">Place Order</string>
+    <string name="checkout_processing">Processing order…</string>
+    <string name="checkout_demo_notice">UI preview — no real charge will be made.</string>
+    <string name="checkout_field_name">Full name</string>
+    <string name="checkout_field_street">Street address</string>
+    <string name="checkout_field_city">City, State &amp; ZIP</string>
+    <string name="checkout_field_card">Card number</string>
+    <string name="checkout_field_expiry">MM/YY</string>
+    <string name="checkout_field_cvc">CVC</string>
+    <string name="checkout_save_address">Use this address</string>
+    <string name="checkout_save_card">Use this card</string>
+    <string name="checkout_error_required">Please complete all required fields.</string>
+    <string name="checkout_error_card">Enter a valid 16-digit card, expiry, and CVC.</string>
+
+    <!-- Order Confirmation -->
+    <string name="confirm_eyebrow">ORDER CONFIRMED</string>
+    <string name="confirm_title">Thank you for your order.</string>
+    <string name="confirm_body">We have reserved your items and prepared your studio dispatch summary.</string>
+    <string name="confirm_order_id">Order ID</string>
+    <string name="confirm_eta">Estimated Delivery</string>
+    <string name="confirm_continue">Continue Shopping</string>
+    <string name="confirm_view_orders">View Order History</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_member_since">Studio Member · UI Preview</string>
+    <string name="profile_appearance">Appearance</string>
+    <string name="profile_theme_system">System</string>
+    <string name="profile_theme_light">Light</string>
+    <string name="profile_theme_dark">Dark</string>
+    <string name="profile_preferences">Preferences</string>
+    <string name="profile_notifications">Drop &amp; order alerts</string>
+    <string name="profile_notifications_sub">Get notified about new editions and shipping updates</string>
+    <string name="profile_orders_title">Order History</string>
+    <string name="profile_orders_empty">No orders placed yet. Complete checkout to see your order timeline here.</string>
+    <string name="profile_addresses_title">Saved Addresses</string>
+</resources>
